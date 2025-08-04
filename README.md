@@ -1,2 +1,2 @@
 # CV-project-page
- Ένα μικρό παράδειγμα ενός ατόμου που θέλει να συστηθεί από τον ιστότοπό του
+ A small example of a person that wants to introduce himself from his website 
